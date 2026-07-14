@@ -11,7 +11,7 @@ A simple LeetCode Metrics Dashboard built using **HTML, CSS, and Vanilla JavaScr
 * Displays solved problems by difficulty
 * Circular progress indicators for Easy, Medium, and Hard solved problems
 * Loading state while fetching data
-* Responsive UI with a custom dark theme inspired by LeetCode
+* the UI is not build for Mobile, Because main Goal was to Use a rest API an understand APIs working
 
 ---
 
