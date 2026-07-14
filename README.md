@@ -1,3 +1,4 @@
+<img width="2554" height="1382" alt="Screenshot 2026-07-14 083427" src="https://github.com/user-attachments/assets/a99dd10f-406d-479e-b9a2-79ba0628f324" />
 # LeetCode Metrics Dashboard
 
 A simple LeetCode Metrics Dashboard built using **HTML, CSS, and Vanilla JavaScript**. The application fetches a user's LeetCode data through a public API and displays key statistics in a clean, responsive interface.
